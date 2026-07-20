@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "DropShip Scout — AliExpress ↔ eBay Product Finder",
+  "version": "0.1.0",
+  "description": "Find winning dropshipping products: compares live AliExpress prices with eBay listings and ranks them by opportunity score.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "DropShip Scout"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.ebay.com/*",
+    "https://api.sandbox.ebay.com/*",
+    "https://api-sg.aliexpress.com/*"
+  ]
+}

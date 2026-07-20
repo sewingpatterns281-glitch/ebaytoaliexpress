@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.zip
+
+# Environment / secrets — never commit real API keys
+.env
+.env.local
+.env.*.local
+
+# Editor & OS noise
+.DS_Store
+.idea/
+.vscode/
+*.log
